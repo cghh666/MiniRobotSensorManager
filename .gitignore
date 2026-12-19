@@ -1,0 +1,21 @@
+# CMake build directory
+build/
+
+# Object files
+*.o
+
+# Library files
+*.a
+*.so
+
+# Executable files
+MiniSensorManager
+test
+
+# Debug files
+core
+core.*
+
+# IDE settings
+.vscode/
+.idea/
